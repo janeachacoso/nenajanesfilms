@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nena Jane — Writer &amp; Director</title>
+<meta name="description" content="Films by Nena Jane — writer and director from Bohol, Philippines. Festival-selected short films and a first feature in development.">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Cormorant+Garamond:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --color-bg:#14100c; --color-surface:#1f1811; --color-text:#f2e6d4;
+    --color-accent:#c9772f; --color-accent-300:#e0a86e;
+    --color-divider:rgba(242,230,212,0.13);
+    --font-heading:'Cormorant Garamond', Georgia, serif; --font-heading-weight:600;
+    --font-body:'Newsreader', Georgia, serif;
+  }
+  body{margin:0;background:var(--color-bg);color:var(--color-text);font-family:var(--font-body)}
+  a{text-decoration:none;color:var(--color-accent-300)}
+  a:hover{color:var(--color-accent)}
+  .nav-link{font-size:14px;padding:6px 2px;cursor:pointer;color:color-mix(in srgb,var(--color-text) 65%,transparent);transition:color .15s}
+  .nav-link:hover{color:var(--color-accent-300)}
+  .nav-link.is-active{color:var(--color-accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 var(--space-6)}
+  .wrap-narrow{max-width:880px;margin:0 auto;padding:64px var(--space-6) 96px}
+  .page{display:none}
+  .page.is-visible{display:block}
+  .card-link{cursor:pointer;display:block;color:inherit;transition:transform .15s}
+  .card-link:hover{transform:translateY(-2px);color:inherit}
+  /* media placeholder: the <img> covers the box once the file exists in images/ */
+  .media{position:relative;overflow:hidden;border-radius:var(--radius-md);background:var(--color-surface);
+    border:1px dashed var(--color-divider);display:grid;place-items:center}
+  .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+  .media span{font-size:11px;letter-spacing:0.06em;text-align:center;padding:10px;
+    opacity:0.5;font-family:ui-monospace,monospace}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-6)}
+  .prose p{font-size:17px;line-height:1.75;opacity:0.9;margin:0 0 var(--space-4)}
+  .label{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;opacity:0.55;margin-bottom:4px}
+  .kicker{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--color-accent);margin-bottom:var(--space-3)}
+  @media (max-width:860px){
+    .grid-3{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr !important}
+  }
+</style>
+</head>
+<body>
+
+<div class="nav" style="border-bottom:1px solid var(--color-divider);position:sticky;top:0;background:var(--color-bg);z-index:10;padding:var(--space-4) var(--space-6)">
+  <span class="nav-brand" style="letter-spacing:0.04em">NENA JANE</span>
+  <a class="nav-link" data-go="home">Home</a>
+  <a class="nav-link" data-go="about">About</a>
+  <a class="nav-link" data-go="films">Films</a>
+  <a class="nav-link" data-go="journal">Journal</a>
+  <a class="nav-link" data-go="press">Press</a>
+  <a class="nav-link" data-go="contact">Contact</a>
+</div>
+
+<!-- ============ HOME ============ -->
+<section class="page" id="home">
+  <div class="wrap">
+    <div class="split" style="display:grid;grid-template-columns:1.1fr 1fr;gap:var(--space-8);align-items:center;padding:72px 0 56px">
+      <div>
+        <div class="kicker">Writer &amp; Director — Bohol, Philippines</div>
+        <h1 style="font-size:56px;line-height:1.02;margin-bottom:var(--space-4)">Films by<br>Nena Jane</h1>
+        <p style="font-size:16px;max-width:480px;opacity:0.82;margin-bottom:var(--space-6)">Stories rooted in Bohol — festival-selected short films now building toward a first feature.</p>
+        <div style="display:flex;gap:var(--space-3)">
+          <a class="btn btn-primary" data-go="films">View the films</a>
+          <a class="btn btn-secondary" data-go="contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="media" style="aspect-ratio:4/3;border-radius:var(--radius-lg)">
+        <img src="images/hero-still.jpg" alt="Still from The Red Banca" onerror="this.remove()">
+        <span>images/hero-still.jpg</span>
+      </div>
+    </div>
+
+    <div style="padding:8px 0 64px">
+      <h2 style="font-size:22px;margin-bottom:var(--space-6)">Selected work</h2>
+      <div class="grid-3">
+        <a class="card-link" data-go="film-redbanca">
+          <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
+            <img src="images/poster-red-banca.jpg" alt="The Red Banca poster" onerror="this.remove()">
+            <span>images/poster-red-banca.jpg</span>
+          </div>
+          <div class="card-kicker">2025</div>
+          <div class="card-title" style="margin-bottom:4px">The Red Banca</div>
+          <p class="card-body" style="opacity:0.75">A haunting act of rebellion in a small Bohol town.</p>
+        </a>
+        <a class="card-link" data-go="film-duwaduwa">
+          <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
+            <img src="images/poster-duwa-duwa.jpg" alt="Duwa-Duwa poster" onerror="this.remove()">
+            <span>images/poster-duwa-duwa.jpg</span>
+          </div>
+          <div class="card-kicker">2022</div>
+          <div class="card-title" style="margin-bottom:4px">Duwa-Duwa</div>
+          <p class="card-body" style="opacity:0.75">A runaway daughter returns home to steal her mother's prized rooster.</p>
+        </a>
+        <a class="card-link" data-go="film-feature">
+          <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
+            <img src="images/poster-feature.jpg" alt="Untitled feature film" onerror="this.remove()">
+            <span>images/poster-feature.jpg</span>
+          </div>
+          <div class="card-kicker">In development</div>
+          <div class="card-title" style="margin-bottom:4px">Untitled Feature Film</div>
+          <p class="card-body" style="opacity:0.75">Nena Jane's first feature-length film, currently in development.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="hr"></div>
+    <div class="split" style="padding:48px 0 64px;display:grid;grid-template-columns:1fr auto;gap:var(--space-6);align-items:center">
+      <div>
+        <h3 style="font-size:20px;margin-bottom:6px">Open for collaboration</h3>
+        <p style="opacity:0.75;margin:0">janeachacoso@gmail.com &nbsp;|&nbsp; IG: @nenajanesfilms</p>
+      </div>
+      <a class="btn btn-primary" data-go="contact">Contact me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="about">
+  <div class="wrap-narrow">
+    <div class="split" style="display:grid;grid-template-columns:280px 1fr;gap:var(--space-8)">
+      <div class="media" style="aspect-ratio:3/4;border-radius:var(--radius-lg)">
+        <img src="images/headshot.jpg" alt="Nena Jane" onerror="this.remove()">
+        <span>images/headshot.jpg</span>
+      </div>
+      <div>
+        <div class="kicker">Film Writer and Director from Philippines</div>
+        <h1 style="font-size:36px;margin-bottom:var(--space-4)">Nena Jane</h1>
+        <p style="font-size:15px;line-height:1.7;opacity:0.88;margin-bottom:var(--space-4)">Nena Jane, a filmmaker from Bohol province, Philippines, debuted DUWA-DUWA at Cinemalaya 2022, backed by a grant from the National Commission for Culture and the Arts (NCCA). The film received acclaim and screened at major Philippine festivals. She previously collaborated with the Binisaya Film Festival on HUWEBES HUWEBES (2019) and MARTES MARTES (2017). In 2023, she joined the ASEAN-Republic of Korea Film Leaders Incubator: FLY and was selected for Platform Busan in 2024. Her latest film, The Red Banca (2025) premiered at the San Diego Asian Film Festival. Currently, she's working on her first feature film.</p>
+        <div class="hr"></div>
+        <h4 style="font-size:14px;margin-bottom:var(--space-3);opacity:0.7">Watch</h4>
+        <div class="media" style="aspect-ratio:16/9;margin-bottom:var(--space-4)">
+          <img src="images/reel-thumb.jpg" alt="Reel" onerror="this.remove()">
+          <span>images/reel-thumb.jpg — or paste a Vimeo/YouTube embed here</span>
+        </div>
+        <h4 style="font-size:14px;margin-bottom:var(--space-3);opacity:0.7">Contact</h4>
+        <p style="margin:0 0 6px"><a href="mailto:janeachacoso@gmail.com">janeachacoso@gmail.com</a></p>
+        <p style="margin:0"><a href="https://www.instagram.com/nenajanesfilms/" target="_blank" rel="noopener">IG: @nenajanesfilms</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILMS ============ -->
+<section class="page" id="films">
+  <div class="wrap" style="padding-top:64px;padding-bottom:96px">
+    <h1 style="font-size:36px;margin-bottom:var(--space-2)">Films</h1>
+    <p style="opacity:0.75;margin-bottom:var(--space-8);max-width:560px">Short films and one feature in development, from Bohol to the festival circuit.</p>
+    <div class="grid-3">
+      <a class="card-link" data-go="film-redbanca">
+        <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
+          <img src="images/poster-red-banca.jpg" alt="The Red Banca poster" onerror="this.remove()">
+          <span>images/poster-red-banca.jpg</span>
+        </div>
+        <div class="card-kicker">2025</div>
+        <div class="card-title" style="margin-bottom:4px">The Red Banca</div>
+        <p class="card-body" style="opacity:0.75">A haunting act of rebellion in a small Bohol town.</p>
+      </a>
+      <a class="card-link" data-go="film-duwaduwa">
+        <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
+          <img src="images/poster-duwa-duwa.jpg" alt="Duwa-Duwa poster" onerror="this.remove()">
+          <span>images/poster-duwa-duwa.jpg</span>
+        </div>
+        <div class="card-kicker">2022</div>
+        <div class="card-title" style="margin-bottom:4px">Duwa-Duwa</div>
+        <p class="card-body" style="opacity:0.75">A runaway daughter returns home to steal her mother's prized rooster.</p>
+      </a>
+      <a class="card-link" data-go="film-feature">
+        <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
+          <img src="images/poster-feature.jpg" alt="Untitled feature film" onerror="this.remove()">
+          <span>images/poster-feature.jpg</span>
+        </div>
+        <div class="card-kicker">In development</div>
+        <div class="card-title" style="margin-bottom:4px">Untitled Feature Film</div>
+        <p class="card-body" style="opacity:0.75">Nena Jane's first feature-length film, currently in development.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILM: THE RED BANCA ============ -->
+<section class="page" id="film-redbanca">
+  <div style="max-width:920px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="films" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Films</a>
+    <div class="split" style="display:grid;grid-template-columns:300px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+      <div class="media" style="aspect-ratio:2/3;border-radius:var(--radius-lg)">
+        <img src="images/poster-red-banca.jpg" alt="The Red Banca poster" onerror="this.remove()">
+        <span>images/poster-red-banca.jpg</span>
+      </div>
+      <div>
+        <div class="card-kicker" style="margin-bottom:6px">2025</div>
+        <h1 style="font-size:34px;margin-bottom:var(--space-3)">The Red Banca</h1>
+        <p style="font-size:15px;line-height:1.7;opacity:0.88;margin-bottom:var(--space-4)">In a small town in Bohol where traditions are sacred, Maria grapples with the weight of an arranged union, culminating in a haunting act of rebellion that leaves her fate suspended between freedom and obligation.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag tag-accent">SDAFF 2025</span>
+          <span class="tag tag-accent">Premiere</span>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-8)">
+      <div class="media" style="aspect-ratio:3/2">
+        <img src="images/red-banca-still-1.jpg" alt="Still 1" onerror="this.remove()">
+        <span>images/red-banca-still-1.jpg</span>
+      </div>
+      <div class="media" style="aspect-ratio:3/2">
+        <img src="images/red-banca-still-2.jpg" alt="Still 2" onerror="this.remove()">
+        <span>images/red-banca-still-2.jpg</span>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="grid-3" style="padding-top:var(--space-4);gap:var(--space-4)">
+      <div><div class="label">Role</div><div style="font-size:14px">Writer / Director</div></div>
+      <div><div class="label">Festival</div><div style="font-size:14px">San Diego Asian Film Festival (2025 premiere)</div></div>
+      <div><div class="label">Status</div><div style="font-size:14px">Released</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILM: DUWA-DUWA ============ -->
+<section class="page" id="film-duwaduwa">
+  <div style="max-width:920px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="films" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Films</a>
+    <div class="split" style="display:grid;grid-template-columns:300px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+      <div class="media" style="aspect-ratio:2/3;border-radius:var(--radius-lg)">
+        <img src="images/poster-duwa-duwa.jpg" alt="Duwa-Duwa poster" onerror="this.remove()">
+        <span>images/poster-duwa-duwa.jpg</span>
+      </div>
+      <div>
+        <div class="card-kicker" style="margin-bottom:6px">2022</div>
+        <h1 style="font-size:34px;margin-bottom:var(--space-3)">Duwa-Duwa</h1>
+        <p style="font-size:15px;line-height:1.7;opacity:0.88;margin-bottom:var(--space-4)">A runaway daughter comes home to steal her mother's prized rooster only to find out it isn't worth as much as she thought.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag tag-accent">Cinemalaya 2022</span>
+          <span class="tag tag-accent">NCCA grant</span>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-8)">
+      <div class="media" style="aspect-ratio:3/2">
+        <img src="images/duwa-duwa-still-1.jpg" alt="Still 1" onerror="this.remove()">
+        <span>images/duwa-duwa-still-1.jpg</span>
+      </div>
+      <div class="media" style="aspect-ratio:3/2">
+        <img src="images/duwa-duwa-still-2.jpg" alt="Still 2" onerror="this.remove()">
+        <span>images/duwa-duwa-still-2.jpg</span>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="grid-3" style="padding-top:var(--space-4);gap:var(--space-4)">
+      <div><div class="label">Role</div><div style="font-size:14px">Writer / Director</div></div>
+      <div><div class="label">Festival</div><div style="font-size:14px">Cinemalaya 2022 (NCCA grant)</div></div>
+      <div><div class="label">Status</div><div style="font-size:14px">Released</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILM: FEATURE ============ -->
+<section class="page" id="film-feature">
+  <div style="max-width:920px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="films" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Films</a>
+    <div class="split" style="display:grid;grid-template-columns:300px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+      <div class="media" style="aspect-ratio:2/3;border-radius:var(--radius-lg)">
+        <img src="images/poster-feature.jpg" alt="Untitled feature film" onerror="this.remove()">
+        <span>images/poster-feature.jpg</span>
+      </div>
+      <div>
+        <div class="card-kicker" style="margin-bottom:6px">In development</div>
+        <h1 style="font-size:34px;margin-bottom:var(--space-3)">Untitled Feature Film</h1>
+        <p style="font-size:15px;line-height:1.7;opacity:0.88;margin-bottom:var(--space-4)">Nena Jane's first feature-length film, currently in development. Details to follow as the project moves toward production.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag tag-accent">First feature</span>
+          <span class="tag tag-accent">In development</span>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-8)">
+      <div class="media" style="aspect-ratio:3/2">
+        <img src="images/feature-still-1.jpg" alt="Still 1" onerror="this.remove()">
+        <span>images/feature-still-1.jpg</span>
+      </div>
+      <div class="media" style="aspect-ratio:3/2">
+        <img src="images/feature-still-2.jpg" alt="Still 2" onerror="this.remove()">
+        <span>images/feature-still-2.jpg</span>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="grid-3" style="padding-top:var(--space-4);gap:var(--space-4)">
+      <div><div class="label">Role</div><div style="font-size:14px">Writer / Director</div></div>
+      <div><div class="label">Festival</div><div style="font-size:14px">—</div></div>
+      <div><div class="label">Status</div><div style="font-size:14px">In development</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNAL ============ -->
+<section class="page" id="journal">
+  <div style="max-width:1000px;margin:0 auto;padding:64px var(--space-6) 96px">
+    <h1 style="font-size:36px;margin-bottom:var(--space-2)">Journal</h1>
+    <p style="opacity:0.75;margin-bottom:var(--space-8);max-width:560px">Notes from set, festival diaries, and writing on the work in progress.</p>
+    <div style="display:grid;gap:var(--space-6)">
+      <a class="card-link" data-go="post-sdaff" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
+        <div class="media" style="aspect-ratio:3/2">
+          <img src="images/journal-sdaff.jpg" alt="" onerror="this.remove()">
+          <span>images/journal-sdaff.jpg</span>
+        </div>
+        <div>
+          <div class="card-kicker" style="margin-bottom:6px">November 2025 — Festival diary</div>
+          <h3 style="font-size:24px;margin-bottom:8px">Premiering The Red Banca in San Diego</h3>
+          <p style="opacity:0.78;margin:0 0 10px;max-width:520px">Notes from the first public screening of The Red Banca at the San Diego Asian Film Festival.</p>
+          <span style="font-size:13px;color:var(--color-accent-300)">Read the entry →</span>
+        </div>
+      </a>
+      <a class="card-link" data-go="post-feature" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
+        <div class="media" style="aspect-ratio:3/2">
+          <img src="images/journal-feature.jpg" alt="" onerror="this.remove()">
+          <span>images/journal-feature.jpg</span>
+        </div>
+        <div>
+          <div class="card-kicker" style="margin-bottom:6px">June 2025 — Writing</div>
+          <h3 style="font-size:24px;margin-bottom:8px">Drafting the first feature</h3>
+          <p style="opacity:0.78;margin:0 0 10px;max-width:520px">Where the feature script stands, and what shifted after Platform Busan.</p>
+          <span style="font-size:13px;color:var(--color-accent-300)">Read the entry →</span>
+        </div>
+      </a>
+      <a class="card-link" data-go="post-bohol" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
+        <div class="media" style="aspect-ratio:3/2">
+          <img src="images/journal-bohol.jpg" alt="" onerror="this.remove()">
+          <span>images/journal-bohol.jpg</span>
+        </div>
+        <div>
+          <div class="card-kicker" style="margin-bottom:6px">February 2025 — Behind the scenes</div>
+          <h3 style="font-size:24px;margin-bottom:8px">Shooting on water in Bohol</h3>
+          <p style="opacity:0.78;margin:0 0 10px;max-width:520px">Working with a real banca, a small crew, and a tide that does not wait.</p>
+          <span style="font-size:13px;color:var(--color-accent-300)">Read the entry →</span>
+        </div>
+      </a>
+      <a class="card-link" data-go="post-fly" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
+        <div class="media" style="aspect-ratio:3/2">
+          <img src="images/journal-fly.jpg" alt="" onerror="this.remove()">
+          <span>images/journal-fly.jpg</span>
+        </div>
+        <div>
+          <div class="card-kicker" style="margin-bottom:6px">October 2023 — Notes</div>
+          <h3 style="font-size:24px;margin-bottom:8px">What the FLY incubator changed</h3>
+          <p style="opacity:0.78;margin:0 0 10px;max-width:520px">On the ASEAN–Republic of Korea Film Leaders Incubator and working alongside regional filmmakers.</p>
+          <span style="font-size:13px;color:var(--color-accent-300)">Read the entry →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNAL POSTS ============ -->
+<section class="page" id="post-sdaff">
+  <div class="prose" style="max-width:720px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="journal" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Journal</a>
+    <div class="card-kicker" style="margin-bottom:8px">November 2025 — Festival diary</div>
+    <h1 style="font-size:38px;line-height:1.1;margin-bottom:var(--space-4)">Premiering The Red Banca in San Diego</h1>
+    <div class="media" style="aspect-ratio:16/9;margin-bottom:var(--space-6);border-radius:var(--radius-lg)">
+      <img src="images/journal-sdaff.jpg" alt="" onerror="this.remove()">
+      <span>images/journal-sdaff.jpg</span>
+    </div>
+    <p>Placeholder entry — replace this text with your own.</p>
+    <p>A festival diary works well here: what the audience responded to, the questions from the Q&amp;A, who you met, and what you would change in the edit if you could.</p>
+    <div class="hr" style="margin-top:var(--space-8)"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:var(--space-4)">
+      <span class="tag tag-accent">The Red Banca</span>
+      <span class="tag tag-accent">SDAFF 2025</span>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="post-feature">
+  <div class="prose" style="max-width:720px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="journal" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Journal</a>
+    <div class="card-kicker" style="margin-bottom:8px">June 2025 — Writing</div>
+    <h1 style="font-size:38px;line-height:1.1;margin-bottom:var(--space-4)">Drafting the first feature</h1>
+    <div class="media" style="aspect-ratio:16/9;margin-bottom:var(--space-6);border-radius:var(--radius-lg)">
+      <img src="images/journal-feature.jpg" alt="" onerror="this.remove()">
+      <span>images/journal-feature.jpg</span>
+    </div>
+    <p>Placeholder entry — replace this text with your own.</p>
+    <p>Good material for this one: the question the feature is trying to answer, how the Bohol setting shapes it, and what stage the draft is at.</p>
+    <div class="hr" style="margin-top:var(--space-8)"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:var(--space-4)">
+      <span class="tag tag-accent">Untitled Feature</span>
+      <span class="tag tag-accent">In development</span>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="post-bohol">
+  <div class="prose" style="max-width:720px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="journal" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Journal</a>
+    <div class="card-kicker" style="margin-bottom:8px">February 2025 — Behind the scenes</div>
+    <h1 style="font-size:38px;line-height:1.1;margin-bottom:var(--space-4)">Shooting on water in Bohol</h1>
+    <div class="media" style="aspect-ratio:16/9;margin-bottom:var(--space-6);border-radius:var(--radius-lg)">
+      <img src="images/journal-bohol.jpg" alt="" onerror="this.remove()">
+      <span>images/journal-bohol.jpg</span>
+    </div>
+    <p>Placeholder entry — replace this text with your own.</p>
+    <p>Production stories travel furthest with programmers and press: the logistics, the improvisation, the one shot that nearly did not happen.</p>
+    <div class="hr" style="margin-top:var(--space-8)"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:var(--space-4)">
+      <span class="tag tag-accent">The Red Banca</span>
+      <span class="tag tag-accent">Production</span>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="post-fly">
+  <div class="prose" style="max-width:720px;margin:0 auto;padding:56px var(--space-6) 96px">
+    <a class="nav-link" data-go="journal" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Journal</a>
+    <div class="card-kicker" style="margin-bottom:8px">October 2023 — Notes</div>
+    <h1 style="font-size:38px;line-height:1.1;margin-bottom:var(--space-4)">What the FLY incubator changed</h1>
+    <div class="media" style="aspect-ratio:16/9;margin-bottom:var(--space-6);border-radius:var(--radius-lg)">
+      <img src="images/journal-fly.jpg" alt="" onerror="this.remove()">
+      <span>images/journal-fly.jpg</span>
+    </div>
+    <p>Placeholder entry — replace this text with your own.</p>
+    <p>Worth naming here: what you took from the programme, and how it changed the way you develop a project.</p>
+    <div class="hr" style="margin-top:var(--space-8)"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:var(--space-4)">
+      <span class="tag tag-accent">FLY 2023</span>
+      <span class="tag tag-accent">Craft</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRESS ============ -->
+<section class="page" id="press">
+  <div class="wrap-narrow">
+    <h1 style="font-size:36px;margin-bottom:var(--space-2)">Press &amp; Festivals</h1>
+    <p style="opacity:0.75;margin-bottom:var(--space-8)">Selections, grants and residencies.</p>
+    <table class="table">
+      <thead><tr><th>Year</th><th>Title / Program</th><th>Festival or organization</th></tr></thead>
+      <tbody>
+        <tr><td style="opacity:0.7">2017</td><td>Martes Martes</td><td>Binisaya Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2019</td><td>Huwebes Huwebes</td><td>Binisaya Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Cinemalaya (NCCA grant)</td></tr>
+        <tr><td style="opacity:0.7">2023</td><td>FLY Incubator</td><td>ASEAN–Republic of Korea Film Leaders Incubator</td></tr>
+        <tr><td style="opacity:0.7">2024</td><td>Selected filmmaker</td><td>Platform Busan</td></tr>
+        <tr><td style="opacity:0.7">2025</td><td>The Red Banca</td><td>San Diego Asian Film Festival</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="contact">
+  <div style="max-width:640px;margin:0 auto;padding:64px var(--space-6) 96px">
+    <h1 style="font-size:36px;margin-bottom:var(--space-2)">Contact</h1>
+    <p style="opacity:0.75;margin-bottom:var(--space-8)">Open for collaboration — festivals, co-productions, crew inquiries.</p>
+    <div class="card elev-sm" style="padding:var(--space-6);gap:var(--space-4)">
+      <div>
+        <div class="label">Email</div>
+        <a href="mailto:janeachacoso@gmail.com" style="font-size:16px;color:var(--color-text)">janeachacoso@gmail.com</a>
+      </div>
+      <div class="hr" style="margin:0"></div>
+      <div>
+        <div class="label">Instagram</div>
+        <a href="https://www.instagram.com/nenajanesfilms/" target="_blank" rel="noopener" style="font-size:16px;color:var(--color-text)">@nenajanesfilms</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  var NAV_FOR = { films:'films', journal:'journal' };
+  function show(id){
+    var pages = document.querySelectorAll('.page');
+    var target = document.getElementById(id) || document.getElementById('home');
+    for (var i=0;i<pages.length;i++) pages[i].classList.remove('is-visible');
+    target.classList.add('is-visible');
+    var top = id.indexOf('film-')===0 ? 'films' : (id.indexOf('post-')===0 ? 'journal' : id);
+    var links = document.querySelectorAll('.nav-link[data-go]');
+    for (var j=0;j<links.length;j++){
+      links[j].classList.toggle('is-active', links[j].getAttribute('data-go')===top);
+    }
+    window.scrollTo(0,0);
+    if (location.hash.slice(1) !== id) history.replaceState(null,'','#'+id);
+  }
+  document.addEventListener('click', function(e){
+    var el = e.target.closest('[data-go]');
+    if (!el) return;
+    e.preventDefault();
+    show(el.getAttribute('data-go'));
+  });
+  window.addEventListener('hashchange', function(){ show(location.hash.slice(1)); });
+  show(location.hash.slice(1) || 'home');
+</script>
+
+</body>
+</html>

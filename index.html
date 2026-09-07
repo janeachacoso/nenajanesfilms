@@ -86,13 +86,13 @@
   .statement{position:relative;overflow:hidden;min-height:92vh;display:flex;
     flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;
     padding:var(--space-8) var(--space-6) 14vh;margin-bottom:var(--space-8)}
-  .statement-bg{position:absolute;inset:0;z-index:0;overflow:hidden;background:var(--color-bg)}
+  .statement-bg{position:absolute;inset:0;z-index:0;overflow:hidden;background:var(--color-bg) url('images/hero-still.jpg') center/cover no-repeat}
   .statement-bg video{width:100%;height:100%;object-fit:cover;display:block;opacity:0.85;
     filter:saturate(0.7) contrast(1.02)}
   /* YouTube loop: 16:9 iframe scaled to cover the panel, pointer-events off */
   .statement-bg iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
     width:100vw;height:56.25vw;min-height:100%;min-width:177.78vh;border:0;
-    pointer-events:none;opacity:0.4;filter:saturate(0.3) contrast(1.05)}
+    pointer-events:none;opacity:0.55;filter:saturate(0.4) contrast(1.05)}
   /* keeps the text legible over any footage, and fades the loop into the page below */
   .statement-bg::after{content:"";position:absolute;inset:0;
     background:linear-gradient(to bottom,rgba(15,17,19,0.35) 0%,rgba(15,17,19,0.28) 45%,rgba(15,17,19,0.92) 88%,var(--color-bg) 100%)}
@@ -142,7 +142,9 @@
 <section class="page" id="home">
   <div class="statement">
     <div class="statement-bg">
-      <video src="images/hero-loop.mp4" autoplay muted loop playsinline preload="auto"></video>
+      <iframe src="https://www.youtube.com/embed/vsEhNUxjdQI?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=vsEhNUxjdQI&amp;controls=0&amp;showinfo=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;disablekb=1" title="" tabindex="-1" aria-hidden="true" allow="autoplay; encrypted-media" frameborder="0"></iframe>
+      <!-- Self-hosted version (restore if you prefer the mp4):
+      <video src="images/hero-loop.mp4" poster="images/hero-still.jpg" autoplay muted loop playsinline preload="auto"></video> -->
     </div>
     <div class="statement-inner">
       <div class="statement-rule"></div>
@@ -177,7 +179,7 @@
       <div class="grid-3">
         <a class="card-link" data-go="film-redbanca">
           <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
-            <img src="images/poster-red-banca.png" alt="The Red Banca poster">
+            <img src="images/poster-red-banca.jpg" alt="The Red Banca poster">
           </div>
           <div class="card-kicker">2025</div>
           <div class="card-title" style="margin-bottom:4px">The Red Banca</div>
@@ -245,7 +247,7 @@
     <div class="grid-3">
       <a class="card-link" data-go="film-redbanca">
         <div class="media" style="aspect-ratio:2/3;margin-bottom:var(--space-3)">
-          <img src="images/poster-red-banca.png" alt="The Red Banca poster">
+          <img src="images/poster-red-banca.jpg" alt="The Red Banca poster">
         </div>
         <div class="card-kicker">2025</div>
         <div class="card-title" style="margin-bottom:4px">The Red Banca</div>
@@ -277,32 +279,31 @@
     <a class="nav-link" data-go="films" style="color:var(--color-accent-300);display:inline-block;margin-bottom:var(--space-6)">← Back to Films</a>
     <div class="split" style="display:grid;grid-template-columns:300px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
       <div class="media" style="aspect-ratio:2/3;border-radius:var(--radius-lg)">
-        <img src="images/poster-red-banca.png" alt="The Red Banca poster">
+        <img src="images/poster-red-banca.jpg" alt="The Red Banca poster">
       </div>
       <div>
         <div class="card-kicker" style="margin-bottom:6px">2025</div>
         <h1 style="font-size:34px;margin-bottom:var(--space-3)">The Red Banca</h1>
         <p style="font-size:15px;line-height:1.7;opacity:0.88;margin-bottom:var(--space-4)">In a small town in Bohol where traditions are sacred, Maria grapples with the weight of an arranged union, culminating in a haunting act of rebellion that leaves her fate suspended between freedom and obligation.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <span class="tag tag-accent">SDAFF 2025</span>
-          <span class="tag tag-accent">Premiere</span>
+          <span class="tag tag-accent">SDAFF 2025 World Premier</span>
+          <span class="tag tag-accent">Binisaya World Best Film 2026</span>
+          <span class="tag tag-accent">Gawad Alternatibo 2026</span>
+          <span class="tag tag-accent">Shameless Plug Film Festival Best AAPI Film</span>
         </div>
       </div>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-8)">
-      <div class="media" style="aspect-ratio:3/2">
-        <img src="images/red-banca-still-1.jpg" alt="Still 1" onerror="this.remove()">
-        <span>images/red-banca-still-1.jpg</span>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);align-items:start;margin-bottom:var(--space-8)">
+      <div style="border-radius:var(--radius-lg);overflow:hidden">
+        <img src="images/red-banca-still-1.jpg" alt="Still from The Red Banca" style="width:100%;height:auto;display:block">
       </div>
-      <div class="media" style="aspect-ratio:3/2">
-        <img src="images/red-banca-still-2.jpg" alt="Still 2" onerror="this.remove()">
-        <span>images/red-banca-still-2.jpg</span>
+      <div style="border-radius:var(--radius-lg);overflow:hidden">
+        <img src="images/red-banca-still-2.jpg" alt="Still from The Red Banca" style="width:100%;height:auto;display:block">
       </div>
     </div>
     <div class="hr"></div>
     <div class="grid-3" style="padding-top:var(--space-4);gap:var(--space-4)">
       <div><div class="label">Role</div><div style="font-size:14px">Writer / Director</div></div>
-      <div><div class="label">Festival</div><div style="font-size:14px">San Diego Asian Film Festival (2025 premiere)</div></div>
       <div><div class="label">Status</div><div style="font-size:14px">Released</div></div>
     </div>
   </div>
@@ -323,23 +324,25 @@
         <div style="display:flex;gap:8px;flex-wrap:wrap">
           <span class="tag tag-accent">Cinemalaya 2022</span>
           <span class="tag tag-accent">NCCA grant</span>
+          <span class="tag tag-accent">GwangHwaMun International Short Film Festival 2022</span>
+          <span class="tag tag-accent">Binisaya Official Selection</span>
+          <span class="tag tag-accent">NABIFILMEX 2022</span>
+          <span class="tag tag-accent">Non-Mindanao Short Film Exhibition 2022</span>
+          <span class="tag tag-accent">Filipino Independent Film Festival Netherlands 2022</span>
         </div>
       </div>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-8)">
-      <div class="media" style="aspect-ratio:3/2">
-        <img src="images/duwa-duwa-still-1.jpg" alt="Still 1" onerror="this.remove()">
-        <span>images/duwa-duwa-still-1.jpg</span>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);align-items:start;margin-bottom:var(--space-8)">
+      <div style="border-radius:var(--radius-lg);overflow:hidden">
+        <img src="images/duwa-duwa-still-1.jpg" alt="Still from Duwa-Duwa" style="width:100%;height:auto;display:block">
       </div>
-      <div class="media" style="aspect-ratio:3/2">
-        <img src="images/duwa-duwa-still-2.jpg" alt="Still 2" onerror="this.remove()">
-        <span>images/duwa-duwa-still-2.jpg</span>
+      <div style="border-radius:var(--radius-lg);overflow:hidden">
+        <img src="images/duwa-duwa-still-2.jpg" alt="Still from Duwa-Duwa" style="width:100%;height:auto;display:block">
       </div>
     </div>
     <div class="hr"></div>
     <div class="grid-3" style="padding-top:var(--space-4);gap:var(--space-4)">
       <div><div class="label">Role</div><div style="font-size:14px">Writer / Director</div></div>
-      <div><div class="label">Festival</div><div style="font-size:14px">Cinemalaya 2022 (NCCA grant)</div></div>
       <div><div class="label">Status</div><div style="font-size:14px">Released</div></div>
     </div>
   </div>
@@ -363,20 +366,17 @@
         </div>
       </div>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-8)">
-      <div class="media" style="aspect-ratio:3/2">
-        <img src="images/feature-still-1.jpg" alt="Still 1" onerror="this.remove()">
-        <span>images/feature-still-1.jpg</span>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);align-items:start;margin-bottom:var(--space-8)">
+      <div style="border-radius:var(--radius-lg);overflow:hidden">
+        <img src="images/feature-still-1.jpg" alt="Reference image for What Do I Do With All These Shoes" style="width:100%;height:auto;display:block">
       </div>
-      <div class="media" style="aspect-ratio:3/2">
-        <img src="images/feature-still-2.jpg" alt="Still 2" onerror="this.remove()">
-        <span>images/feature-still-2.jpg</span>
+      <div style="border-radius:var(--radius-lg);overflow:hidden">
+        <img src="images/feature-still-2.jpg" alt="Reference image for What Do I Do With All These Shoes" style="width:100%;height:auto;display:block">
       </div>
     </div>
     <div class="hr"></div>
     <div class="grid-3" style="padding-top:var(--space-4);gap:var(--space-4)">
       <div><div class="label">Role</div><div style="font-size:14px">Writer / Director</div></div>
-      <div><div class="label">Festival</div><div style="font-size:14px">—</div></div>
       <div><div class="label">Status</div><div style="font-size:14px">In development</div></div>
     </div>
   </div>
@@ -389,7 +389,7 @@
     <p style="opacity:0.75;margin-bottom:var(--space-8);max-width:560px">Notes from set, festival diaries, and writing on the work in progress.</p>
     <div style="display:grid;gap:var(--space-6)">
       <a class="card-link" data-go="post-sdaff" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
-        <div class="media" style="aspect-ratio:3/2">
+        <div class="media" style="aspect-ratio:16/9">
           <img src="images/journal-sdaff.jpg" alt="" onerror="this.remove()">
           <span>images/journal-sdaff.jpg</span>
         </div>
@@ -401,7 +401,7 @@
         </div>
       </a>
       <a class="card-link" data-go="post-feature" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
-        <div class="media" style="aspect-ratio:3/2">
+        <div class="media" style="aspect-ratio:16/9">
           <img src="images/journal-feature.jpg" alt="" onerror="this.remove()">
           <span>images/journal-feature.jpg</span>
         </div>
@@ -413,7 +413,7 @@
         </div>
       </a>
       <a class="card-link" data-go="post-bohol" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
-        <div class="media" style="aspect-ratio:3/2">
+        <div class="media" style="aspect-ratio:16/9">
           <img src="images/journal-bohol.jpg" alt="" onerror="this.remove()">
           <span>images/journal-bohol.jpg</span>
         </div>
@@ -425,7 +425,7 @@
         </div>
       </a>
       <a class="card-link" data-go="post-fly" style="display:grid;grid-template-columns:260px 1fr;gap:var(--space-6);align-items:start;padding-bottom:var(--space-6);border-bottom:1px solid var(--color-divider)">
-        <div class="media" style="aspect-ratio:3/2">
+        <div class="media" style="aspect-ratio:16/9">
           <img src="images/journal-fly.jpg" alt="" onerror="this.remove()">
           <span>images/journal-fly.jpg</span>
         </div>
@@ -528,9 +528,17 @@
         <tr><td style="opacity:0.7">2017</td><td>Martes Martes</td><td>Binisaya Movement</td></tr>
         <tr><td style="opacity:0.7">2019</td><td>Huwebes Huwebes</td><td>Binisaya Movement</td></tr>
         <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Cinemalaya (Shorts) with NCCA grant</td></tr>
+        <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Official Selection at GwangHwaMun International Short Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Official Selection at Binisaya Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Official Selection at NABIFILMEX</td></tr>
+        <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Official Selection at the Non-Mindanao Short Film Exhibition, Mindanao Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2022</td><td>Duwa-Duwa</td><td>Official Selection at Filipino Independent Film Festival Netherlands</td></tr>
         <tr><td style="opacity:0.7">2023</td><td>FLY Incubator</td><td>ASEAN–Republic of Korea Film Leaders Incubator in Da Lat, Vietnam</td></tr>
         <tr><td style="opacity:0.7">2024</td><td>Selected filmmaker</td><td>Platform Busan during the Busan International Film Festival</td></tr>
-        <tr><td style="opacity:0.7">2025</td><td>The Red Banca</td><td>Official Selection at San Diego Asian Film Festival, Best Film World at Binisaya International Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2025</td><td>The Red Banca</td><td>World Premiere at San Diego Asian Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2026</td><td>The Red Banca</td><td>Best Film World at Binisaya International Film Festival</td></tr>
+        <tr><td style="opacity:0.7">2026</td><td>The Red Banca</td><td>Gawad Alternatibo</td></tr>
+        <tr><td style="opacity:0.7">2026</td><td>The Red Banca</td><td>Best AAPI Film at Shameless Plug Film Festival</td></tr>
       </tbody>
     </table>
   </div>
